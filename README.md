@@ -1,7 +1,4 @@
-<img width="1615" height="880" alt="Screenshot 2026-12-07 150344" src="https://github.com/user-attachments/assets/969863a7-8124-4474-aa8c-72fbe9217fc2" />
-# EXPT 2 - Verification of Logic Gates
-### SIMULATION AND VERIFICATION OF AND, OR, AND NOT GATES
-## Aim
+
 To design, implement, and verify the functionality of basic AND, OR, and NOT logic gates using Verilog HDL, and verify the functionality using Synopsys VCS and DVE.
 # Software Required
 •	Synopsys VCS
