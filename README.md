@@ -1,3 +1,4 @@
+<img width="1615" height="880" alt="Screenshot 2026-12-07 150344" src="https://github.com/user-attachments/assets/969863a7-8124-4474-aa8c-72fbe9217fc2" />
 # EXPT 2 - Verification of Logic Gates
 ### SIMULATION AND VERIFICATION OF AND, OR, AND NOT GATES
 ## Aim
@@ -78,6 +79,8 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
+
+<img width="1615" height="880" alt="Screenshot 2026-12-07 150344" src="https://github.com/user-attachments/assets/f4ff3f3d-922e-47f9-9e9d-7f181fc2b83b" />
 
 
  
